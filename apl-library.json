@@ -1,0 +1,20 @@
+{
+  "name": "hermes_plugin_qdrant_memory",
+  "package": "hermes-plugin-qdrant-memory",
+  "version": "1.0.0",
+  "title": "مكتبة hermes_plugin_qdrant_memory للغة APL",
+  "description": "مكتبة hermes_plugin_qdrant_memory للغة APL. كلمات عربية للغة APL تلف حزمة qdrant_memory.",
+  "entry": "hermes_plugin_qdrant_memory_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hermes-plugin-qdrant-memory"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hermes_plugin_qdrant_memory"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hermes_plugin_qdrant_memory"
+}
