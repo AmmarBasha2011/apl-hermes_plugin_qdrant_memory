@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة hermes_plugin_qdrant_memory للغة APL
 
 مكتبة hermes_plugin_qdrant_memory للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qdrant_memory`.
